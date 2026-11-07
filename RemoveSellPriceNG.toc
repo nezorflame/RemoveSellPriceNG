@@ -2,7 +2,7 @@
 ## Title: Remove Sell Price NG
 ## Author: nezorflame
 ## Notes: Removes the vendor price from the default item tooltips. Supports Midnight and WoW Forever.
-## Version: 1.2.0
+## Version: 1.2.0.0
 
 ## X-Curse-Project-ID: 960517
 

@@ -6,3 +6,5 @@ This addon was inspired by the [RichyJ](https://www.curseforge.com/members/richy
 It doesn't contain any code from the original work, hence the new license and author (me).
 
 CurseForge link: [Remove Sell Price NG](https://www.curseforge.com/wow/addons/remove-sell-price-ng)
+
+Supports both WoW Midnight (retail) and WoW Forever from a single package.
